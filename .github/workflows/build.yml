@@ -19,7 +19,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q moonphase-dec-21-2026-3-22-33-pm.zip -d project
+          unzip -q moonphase-dec-21-2026-4-00-52-pm.zip -d project
       - name: Generate debug keystore
         run: |
           keytool -genkey -v \
